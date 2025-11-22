@@ -1,1 +1,2 @@
 # task1-landing-page
+Responsive Landing Page (HTML + CSS) | A simple responsive landing page built using HTML5 and CSS3. Includes header with logo + navigation, hero section with title, paragraph and call-to-action button, and a footer. Mobile-friendly layout created using Flexbox and media queries. Files included: index.html and style.css. How to run: open folder in VS Code → right-click index.html → "Open with Live Server". Features: clean UI, responsive design, navigation links, centered hero section, and smooth layout on all screen sizes.
